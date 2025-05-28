@@ -1,0 +1,603 @@
+/* -------------------------------------Home Page--------------------------------------------- */
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    font-family: cursive;
+}
+
+#container-1 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkNLaQJ5JB57oYAFz8zIoK4aIJFOmgHX-ehSk-dRqaUJjH6tjztbwMWB4lh3qqC_KsXxstkZbI6OYiwuY5FitZftgV1ZFBlUwcj1JzFzXiUmoaUFtu8Bt6Avg2krIXBptjQAbaU962Do8MJLwF6J4RtIxYHZCAQ1Xt-T2eNS2QbDh4AdVot9MW4igzCns/s1920/avengers-vs-thanos-backgrouund-image-wallpaper-4k.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    /* background-color: rgba(0, 0, 0, 0.7); */
+    padding: 10px 20px;
+    z-index: 1000;
+}
+
+.navbar h2 {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.navbar h2 span {
+    color: red;
+    font-size: 2rem;
+}
+
+.navpages {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navpages li {
+    margin: 0 10px;
+}
+
+.navpages li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.navpages li a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+.body-content {
+    color: white;
+    text-align: center;
+    margin-top: 60px; 
+}
+
+.body-content h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.body-content p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.body-content button {
+    background-color: red;
+    color: white;
+    border: 1px solid black;
+    border-radius: 15px;
+    width: 120px;
+    height: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.body-content button:hover {
+    background-color: transparent;
+    color: red;
+    border: 1px solid red;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .navbar h2 {
+        margin-bottom: 10px;
+    }
+
+    .navpages {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navpages li {
+        margin: 5px;
+    }
+
+    .body-content h1 {
+        font-size: 2rem;
+    }
+
+    .body-content p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar h2 {
+        font-size: 1.2rem;
+    }
+
+    .navbar h2 span {
+        font-size: 1.5rem;
+    }
+
+    .navpages li a {
+        font-size: 1rem;
+    }
+
+    .body-content h1 {
+        font-size: 1.5rem;
+    }
+
+    .body-content p {
+        font-size: 0.9rem;
+    }
+
+    .body-content button {
+        width: 100px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+}
+
+/* -----------------------------------------About Page------------------------------------------------ */
+
+#container-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 100px 540px;
+    /* gap: 10px; */
+    padding: 10px;
+}
+
+.box1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 2rem;
+    color: red;
+    padding: 20px;
+}
+
+.box2 img {
+    width: 100%;
+    height: 540px;
+    display: block;
+}
+
+.box3 {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.box3 h1 {
+    color: black;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.box3 p {
+    color: black;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.box3 button {
+    background-color: red;
+    color: white;
+    height: 50px;
+    width: 120px;
+    border: 1px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.box3 button:hover {
+    background-color: transparent;
+    color: red;
+    border: 1px solid red;
+}
+#container-2 .box3 h1,p{
+    color:black;
+    font-weight: 50;
+    font-family: cursive;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #container-2 {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+    }
+
+    .box1 {
+        font-size: 1.5rem;
+    }
+
+    .box3 h1 {
+        font-size: 1.25rem;
+    }
+
+    .box3 p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .box1 {
+        font-size: 1.25rem;
+    }
+
+    .box3 h1 {
+        font-size: 1rem;
+    }
+
+    .box3 p {
+        font-size: 0.8rem;
+    }
+
+    .box3 button {
+        width: 100px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+}
+
+/* -----------------------------------Gallary Page------------------------------------------------ */
+
+#container-3 {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    padding: 10px;
+}
+
+.container3box {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#container-3 .container3box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.8s ease-in-out;
+}
+
+#container-3 .container3box .container3-body-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+#container-3 .container3box .container3-body-content h1,
+#container-3 .container3box .container3-body-content p {
+    color: red;
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+
+#container-3 .container3box .container3-body-content button {
+    background-color: red;
+    color: white;
+    height: 50px;
+    width: 120px;
+    border: 1px solid black;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#container-3 .container3box .container3-body-content button:hover {
+    background-color: transparent;
+    color: red;
+    border: 1px solid red;
+}
+
+#container-3 .container3box:hover img {
+    transform: scale(1.1);
+}
+
+#container-3 .container3box:hover .container3-body-content {
+    opacity: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    #container-3 {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    #container-3 {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6, 1fr);
+    }
+
+    #container-3 .container3box .container3-body-content h1,
+    #container-3 .container3box .container3-body-content p {
+        font-size: 1.25rem;
+    }
+
+    #container-3 .container3box .container3-body-content button {
+        width: 100px;
+        height: 40px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #container-3 .container3box .container3-body-content h1,
+    #container-3 .container3box .container3-body-content p {
+        font-size: 1rem;
+    }
+
+    #container-3 .container3box .container3-body-content button {
+        width: 90px;
+        height: 35px;
+        font-size: 0.8rem;
+    }
+}
+
+/* --------------------------------------------Team Page---------------------------------------------------------- */
+
+#container-4 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto 540px;
+    gap: 10px;
+    padding: 10px;
+}
+
+.teambox1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 2rem;
+    color: white;
+    padding: 20px;
+    font-weight: bolder;
+}
+
+.teambox img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover; /* Ensures images maintain aspect ratio */
+}
+
+/* Media Query for Tablets (768px and below) */
+@media (max-width: 768px) {
+    #container-4 {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns for tablets */
+        grid-template-rows: auto 540px 540px; /* Adjust rows for 2 columns */
+    }
+
+    .teambox1 {
+        font-size: 1.8rem; /* Slightly smaller font size */
+    }
+}
+
+/* Media Query for Mobile Devices (480px and below) */
+@media (max-width: 480px) {
+    #container-4 {
+        grid-template-columns: 1fr; /* 1 column for mobile */
+        grid-template-rows: auto repeat(3, 400px); /* Stack images vertically */
+    }
+
+    .teambox1 {
+        font-size: 1.5rem; /* Smaller font size for mobile */
+    }
+
+    .teambox img {
+        height: 400px; /* Adjust image height for mobile */
+    }
+}
+
+/* -------------------------------------------Contact Page------------------------------------------------ */
+
+.container-5 {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto auto;
+    padding: 10px;
+}
+
+.contactBox1 {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: red;
+    font-size: 2rem;
+    text-align: center;
+    padding: 20px;
+}
+
+.contactBox2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contactBox3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contactBox3 input,
+.contactBox3 textarea {
+    width: 100%;
+    max-width: 400px;
+    height: 50px;
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 7px;
+    color: white;
+    font-size: 1rem;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.contactBox3 textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.contactBox3 button {
+    background-color: red;
+    color: white;
+    height: 50px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid black;
+    border-radius: 7px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.contactBox3 button:hover {
+    background-color: transparent;
+    color: red;
+    border: 1px solid red;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container-5 {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+    }
+
+    .contactBox1 {
+        font-size: 1.5rem;
+    }
+
+    .contactBox3 input,
+    .contactBox3 textarea,
+    .contactBox3 button {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .contactBox1 {
+        font-size: 1.25rem;
+    }
+
+    .contactBox3 input,
+    .contactBox3 textarea,
+    .contactBox3 button {
+        font-size: 0.9rem;
+    }
+}
+.bottom{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 10px;
+    text-align: center;
+}
+.bottom h3,p,a{
+    color: white;
+    font-family: cursive;
+    text-decoration: none;
+}
+.first a{
+    margin-right: 20px; /* Add gap between icons */
+    color: aqua; /* Icon color */
+    font-size: 2rem; /* Icon size */
+    text-decoration: none; /* Remove underline */
+}
+.first a:hover i{
+    color: red;
+}
+.bottom-menu a:hover{
+    color: red;
+}
+.bottom-services a:hover{
+    color: red;
+}
+
+/* Media query for tablets (768px and below) */
+@media (max-width: 768px) {
+.bottom {
+flex-direction: column;
+}
+
+.bottom > div {
+flex: 1 1 auto; /* Allow divs to take full width */
+}
+
+.bottom h3 {
+font-size: 1.3rem;
+}
+
+.bottom p {
+font-size: 0.9rem;
+}
+
+.bottom i {
+font-size: 1.2rem;
+}
+}
+
+/* Media query for mobile devices (480px and below) */
+@media (max-width: 480px) {
+.bottom h3 {
+font-size: 1.2rem;
+}
+
+.bottom p {
+font-size: 0.8rem;
+}
+
+.bottom i {
+font-size: 1rem;
+}
+
+.bottom-menu a,
+.bottom-services a {
+display: block; /* Stack links vertically */
+margin: 5px 0;
+}
+}
